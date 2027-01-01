@@ -1,0 +1,9 @@
+plugins { id 'com.android.application' version '8.7.3' }
+android {
+  namespace 'br.nevoa.pedal'
+  compileSdk 35
+  defaultConfig { applicationId 'br.nevoa.pedal'; minSdk 24; targetSdk 35; versionCode 2; versionName '2.0' }
+  signingConfigs { debug { storeFile file('../pedal.jks'); storePassword 'nevoapedal'; keyAlias 'pedal'; keyPassword 'nevoapedal' } }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies { implementation 'org.maplibre.gl:android-sdk:11.8.0' }
